@@ -1,0 +1,13 @@
+{
+  "name": "子微 · 个人作品集",
+  "short_name": "子微作品集",
+  "description": "导演 / 策划 / 视觉设计 个人作品集",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#0e0e11",
+  "theme_color": "#0e0e11",
+  "icons": [
+    { "src": "images/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "images/icon-512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}
